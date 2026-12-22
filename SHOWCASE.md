@@ -75,8 +75,8 @@ and it's worth taking: `[measured]` is the strongest grade this list has.
 
 ## Current showcase
 
-**Nothing here yet.** Be the first, or the second — a showcase with several
-entries is more useful to a reader than one with none.
+- **[Claude Limit Saver (clsaver)](https://github.com/aaqilmohamedkt/claude-limit-saver)** — zero-dependency local Rust CLI that compresses text before it is pasted into an LLM: log deduplication, JSON compaction, prose filler removal, chat summarization, chunking, token estimation and budget tracking (`cargo install claude-limit-saver`). `Δin −87.8%` (estimated, total) — baseline: uncompressed built-in sample texts vs. compressed output, using the tool's own token estimator, n=4 categories (verbose prose −83.9%, logs −98.2%, JSON −82.8%, code −44.4%), re-runnable via `clsaver benchmark`; tokens-out and wall-clock not measured (local pre-processing, no model/API call). `[self-reported]` — author-measured, no model/harness, 2026-12-22. Caveat: prose/chat compression is lossy and can drop nuance; review output before use. Disclosure: submitted by the author, Aaqil Mohamed, with AI assistance. See #4.
+ 
 
 Three routes in, in increasing order of effort:
 
